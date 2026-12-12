@@ -1,0 +1,27 @@
+# When you push a tag like v1.0.0, builds the single-file version
+# and attaches it to a GitHub Release as ccna-course.html.
+name: Release single-file build
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build:single
+      - run: cp dist-single/index.html ccna-course.html
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: ccna-course.html
+          generate_release_notes: true

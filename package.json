@@ -1,0 +1,50 @@
+{
+  "name": "ccna-master-course",
+  "version": "1.0.0",
+  "description": "Free interactive CCNA 200-301 v2.0 course: 53 lessons, animated packet simulations, a simulated Cisco IOS terminal, troubleshooting labs, quizzes and a timed exam simulator.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:single": "tsc && vite build --mode single",
+    "preview": "vite preview",
+    "typecheck": "tsc"
+  },
+  "keywords": [
+    "ccna",
+    "ccna-200-301",
+    "cisco",
+    "networking",
+    "subnetting",
+    "ospf",
+    "vlan",
+    "stp",
+    "network-simulator",
+    "ios",
+    "education",
+    "react",
+    "typescript"
+  ],
+  "author": "Mohamed Omar Guenaien",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.19",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}

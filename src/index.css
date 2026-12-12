@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html.light { color-scheme: light; }
+
+body {
+  @apply bg-slate-50 text-slate-700 dark:bg-ink-950 dark:text-slate-300 antialiased;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.card { @apply rounded-xl border border-slate-200 bg-white dark:border-ink-700 dark:bg-ink-900/80; }
+.card-hover { @apply transition hover:border-cyan-500/50 hover:shadow-[0_0_0_1px_rgba(34,211,238,0.15),0_8px_30px_-12px_rgba(34,211,238,0.25)]; }
+.btn { @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition disabled:opacity-40 disabled:cursor-not-allowed; }
+.btn-primary { @apply btn bg-cyan-500 text-ink-950 hover:bg-cyan-400; }
+.btn-ghost { @apply btn border border-slate-300 text-slate-700 hover:bg-slate-100 dark:border-ink-600 dark:text-slate-200 dark:hover:bg-ink-800; }
+.btn-danger { @apply btn border border-rose-500/50 text-rose-500 hover:bg-rose-500/10; }
+.chip { @apply inline-flex items-center rounded-md px-1.5 py-0.5 text-[11px] font-semibold tracking-wide; }
+.label { @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400; }
+
+.md .h2 { @apply mt-6 mb-2 text-lg font-semibold text-slate-900 dark:text-white; }
+.md .h3 { @apply mt-5 mb-2 text-base font-semibold text-slate-900 dark:text-cyan-100; }
+.md .h4 { @apply mt-4 mb-1 text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300; }
+.md .p { @apply my-2.5 leading-7; }
+.md .ul { @apply my-2 ml-5 list-disc space-y-1.5 leading-7 marker:text-cyan-500; }
+.md .ol { @apply my-2 ml-5 list-decimal space-y-1.5 leading-7 marker:text-cyan-500 marker:font-semibold; }
+.md .ul .ul { @apply my-1; }
+.md .ic { @apply rounded bg-slate-100 px-1 py-0.5 font-mono text-[0.85em] text-cyan-700 dark:bg-ink-800 dark:text-cyan-300; }
+.md .lnk { @apply text-cyan-600 underline decoration-cyan-500/40 underline-offset-2 hover:decoration-cyan-400 dark:text-cyan-400; }
+.md .tablewrap { @apply my-3 overflow-x-auto rounded-lg border border-slate-200 dark:border-ink-700; }
+.md table { @apply w-full text-left text-sm; }
+.md th { @apply bg-slate-100 px-3 py-2 font-semibold text-slate-800 dark:bg-ink-800 dark:text-slate-100; }
+.md td { @apply border-t border-slate-200 px-3 py-2 align-top dark:border-ink-700; }
+.codeblock { @apply my-3 overflow-hidden rounded-lg border border-slate-300 bg-[#050913] dark:border-ink-700; }
+.codelabel { @apply border-b border-ink-700 bg-ink-900 px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-slate-400; }
+.codeblock pre { @apply overflow-x-auto p-3 font-mono text-[12.5px] leading-relaxed text-slate-300; }
+.callout { @apply my-3 rounded-lg border-l-4 px-4 py-2; }
+.calloutlabel { @apply text-[11px] font-bold uppercase tracking-wider opacity-80; }
+.callout .md .p:first-child { @apply mt-1; }
+
+.scroll-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.35); border-radius: 3px; }
+
+@keyframes pulse-ring { 0% { opacity: .9; r: 26; } 100% { opacity: 0; r: 40; } }
+.pulse-ring { animation: pulse-ring 1.4s ease-out infinite; }
+@keyframes dash { to { stroke-dashoffset: -20; } }
+.flow { stroke-dasharray: 6 4; animation: dash 0.8s linear infinite; }
+.fade-in { animation: fadein .25s ease-out; }
+@keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
