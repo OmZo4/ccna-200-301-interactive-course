@@ -6,7 +6,7 @@
 
 Lessons · animated packet simulations · a simulated Cisco IOS terminal · troubleshooting labs · quizzes · a timed exam simulator
 
-[**▶ Open the live course**](https://YOUR-USERNAME.github.io/ccna-200-301-interactive-course/) · [How to run it](#-how-to-run-it) · [What's inside](#-whats-inside) · [Contributing](CONTRIBUTING.md)
+[**▶ Open the live course**](https://OmZo4.github.io/ccna-200-301-interactive-course/) · [How to run it](#-how-to-run-it) · [What's inside](#-whats-inside) · [Contributing](CONTRIBUTING.md)
 
 ![Dashboard](docs/screenshots/dashboard.png)
 
@@ -50,7 +50,7 @@ You have **three options**. Pick the one that suits you.
 
 ### Option 1 — Just use it online (no installation)
 
-Open the live version: **https://YOUR-USERNAME.github.io/ccna-200-301-interactive-course/**
+Open the live version: **https://OmZo4.github.io/ccna-200-301-interactive-course/**
 
 That's it. Your progress is saved in your browser.
 
@@ -85,7 +85,7 @@ Node.js is the program that runs the project.
 
 **With Git:**
 ```bash
-git clone https://github.com/YOUR-USERNAME/ccna-200-301-interactive-course.git
+git clone https://github.com/OmZo4/ccna-200-301-interactive-course.git
 cd ccna-200-301-interactive-course
 ```
 
